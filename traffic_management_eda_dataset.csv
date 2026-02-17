@@ -1,0 +1,651 @@
+Timestamp,City_Zone,Intersection_Type,Road_Condition,Total_Vehicle_Count,Heavy_Vehicle_Count,Emergency_Vehicle_Detected,Signal_Cycle_Length_sec,Average_Queue_Length,Fuel_Consumption_L_per_hr,Noise_Level_dB,Traffic_Violations_Count,Traffic_Flow_Status
+2025-02-01 05:00:00,Commercial,4-Way,Under Construction,71,110,0,82,54,5.67,107,4,Blocked
+2025-02-01 05:10:00,Residential,T-Junction,Under Construction,160,34,1,92,72,7.35,101,19,Blocked
+2025-02-01 05:20:00,School Zone,4-Way,Dry,116,109,1,174,24,6.23,88,3,Moderate
+2025-02-01 05:30:00,Industrial,4-Way,Dry,442,5,0,118,18,5.97,59,14,Smooth
+2025-02-01 05:40:00,Industrial,T-Junction,Under Construction,341,116,1,174,19,5.04,100,2,Smooth
+2025-02-01 05:50:00,Industrial,Roundabout,Dry,383,23,0,117,14,7.04,88,0,Smooth
+2025-02-01 06:00:00,Industrial,Roundabout,Under Construction,77,64,0,119,27,6.64,72,3,Moderate
+2025-02-01 06:10:00,Commercial,Roundabout,Dry,482,86,1,98,66,6.43,67,3,Blocked
+2025-02-01 06:20:00,School Zone,Roundabout,Under Construction,100,45,0,72,57,6.69,52,14,Blocked
+2025-02-01 06:30:00,Residential,T-Junction,Under Construction,335,90,1,66,7,3.69,89,5,Smooth
+2025-02-01 06:40:00,Industrial,T-Junction,Under Construction,48,44,1,177,74,2.5,91,2,Blocked
+2025-02-01 06:50:00,Residential,Roundabout,Under Construction,302,13,1,113,9,8.26,104,7,Smooth
+2025-02-01 07:00:00,Industrial,4-Way,Under Construction,188,83,0,101,44,7.36,102,3,Moderate
+2025-02-01 07:10:00,Industrial,T-Junction,Dry,165,20,1,171,28,3.04,90,9,Moderate
+2025-02-01 07:20:00,Residential,Roundabout,Under Construction,91,15,0,137,74,2.63,59,9,Blocked
+2025-02-01 07:30:00,Industrial,Roundabout,Wet,467,95,0,169,49,3.49,104,2,Moderate
+2025-02-01 07:40:00,Commercial,T-Junction,Wet,466,104,1,154,42,4.16,82,5,Moderate
+2025-02-01 07:50:00,Commercial,T-Junction,Wet,281,91,0,141,6,4.93,52,7,Smooth
+2025-02-01 08:00:00,Residential,T-Junction,Wet,48,77,0,154,46,3.62,90,13,Moderate
+2025-02-01 08:10:00,School Zone,4-Way,Wet,92,85,1,151,24,5.07,104,15,Moderate
+2025-02-01 08:20:00,School Zone,4-Way,Wet,430,41,1,176,74,8.14,101,16,Blocked
+2025-02-01 08:30:00,Industrial,Roundabout,Under Construction,475,107,1,61,25,6.89,101,12,Moderate
+2025-02-01 08:40:00,Commercial,T-Junction,Under Construction,232,113,0,135,65,4.01,59,13,Blocked
+2025-02-01 08:50:00,School Zone,4-Way,Dry,397,64,1,75,47,6.02,93,13,Moderate
+2025-02-01 09:00:00,Industrial,Roundabout,Dry,468,45,0,180,53,2.55,99,8,Blocked
+2025-02-01 09:10:00,School Zone,4-Way,Under Construction,271,116,0,91,42,2.51,52,10,Moderate
+2025-02-01 09:20:00,School Zone,T-Junction,Dry,490,116,0,98,18,4.94,78,19,Smooth
+2025-02-01 09:30:00,Commercial,4-Way,Under Construction,389,22,0,128,21,6.76,97,17,Moderate
+2025-02-01 09:40:00,Industrial,T-Junction,Under Construction,300,22,1,153,27,5.18,76,6,Moderate
+2025-02-01 09:50:00,Residential,4-Way,Wet,297,58,1,125,48,3.62,89,2,Moderate
+2025-02-01 10:00:00,Commercial,Roundabout,Wet,52,28,0,170,26,2.65,61,18,Moderate
+2025-02-01 10:10:00,School Zone,T-Junction,Wet,485,37,0,118,18,5.79,104,14,Smooth
+2025-02-01 10:20:00,Residential,T-Junction,Dry,416,44,0,94,22,2.71,83,4,Moderate
+2025-02-01 10:30:00,Residential,Roundabout,Under Construction,319,29,0,121,38,6.81,69,10,Moderate
+2025-02-01 10:40:00,Industrial,T-Junction,Under Construction,312,15,1,91,31,4.84,78,3,Moderate
+2025-02-01 10:50:00,Commercial,Roundabout,Wet,207,8,0,71,64,4.82,107,20,Blocked
+2025-02-01 11:00:00,Commercial,4-Way,Under Construction,432,116,1,125,63,6.16,63,5,Blocked
+2025-02-01 11:10:00,Residential,Roundabout,Dry,145,52,0,168,69,7.11,69,9,Blocked
+2025-02-01 11:20:00,Commercial,T-Junction,Under Construction,447,12,0,110,48,4.78,62,7,Moderate
+2025-02-01 11:30:00,Industrial,T-Junction,Dry,231,92,0,170,43,4.02,72,12,Moderate
+2025-02-01 11:40:00,Industrial,4-Way,Wet,301,114,0,120,7,5.74,71,19,Smooth
+2025-02-01 11:50:00,Commercial,T-Junction,Wet,409,67,1,107,14,4.27,78,9,Smooth
+2025-02-01 12:00:00,Industrial,4-Way,Dry,151,57,0,88,37,6.05,73,1,Moderate
+2025-02-01 12:10:00,School Zone,T-Junction,Dry,360,119,1,70,38,5.66,98,8,Moderate
+2025-02-01 12:20:00,Residential,Roundabout,Wet,204,67,1,75,50,6.14,71,4,Blocked
+2025-02-01 12:30:00,Residential,4-Way,Under Construction,403,99,1,68,47,6.23,58,11,Moderate
+2025-02-01 12:40:00,School Zone,4-Way,Under Construction,227,38,0,145,52,5.76,63,19,Blocked
+2025-02-01 12:50:00,School Zone,T-Junction,Wet,290,81,0,86,26,5.38,78,7,Moderate
+2025-02-01 13:00:00,Residential,T-Junction,Dry,117,37,1,92,23,5.51,109,6,Moderate
+2025-02-01 13:10:00,School Zone,T-Junction,Dry,492,52,1,128,12,6.28,102,0,Smooth
+2025-02-01 13:20:00,Residential,Roundabout,Dry,405,34,1,68,19,4.05,85,13,Smooth
+2025-02-01 13:30:00,Commercial,Roundabout,Under Construction,121,97,1,151,5,3.09,81,10,Smooth
+2025-02-01 13:40:00,Residential,T-Junction,Dry,227,23,1,66,41,4.97,52,14,Moderate
+2025-02-01 13:50:00,Industrial,4-Way,Under Construction,320,39,0,168,33,6.8,109,7,Moderate
+2025-02-01 14:00:00,Industrial,Roundabout,Dry,228,68,1,106,76,7.19,70,5,Blocked
+2025-02-01 14:10:00,Commercial,Roundabout,Dry,183,95,1,178,45,3.03,62,20,Moderate
+2025-02-01 14:20:00,School Zone,Roundabout,Dry,76,7,1,153,80,4.18,108,4,Blocked
+2025-02-01 14:30:00,Commercial,T-Junction,Dry,267,98,1,77,53,4.41,93,11,Blocked
+2025-02-01 14:40:00,Commercial,Roundabout,Under Construction,106,10,1,95,57,8.47,98,3,Blocked
+2025-02-01 14:50:00,Residential,T-Junction,Dry,78,103,1,172,24,7.78,101,15,Moderate
+2025-02-01 15:00:00,Residential,4-Way,Under Construction,89,120,0,122,73,3.82,88,3,Blocked
+2025-02-01 15:10:00,Industrial,T-Junction,Dry,486,53,0,62,66,6.38,60,20,Blocked
+2025-02-01 15:20:00,School Zone,Roundabout,Under Construction,421,12,1,153,43,6.35,96,18,Moderate
+2025-02-01 15:30:00,Residential,Roundabout,Under Construction,91,82,0,62,30,4.95,91,8,Moderate
+2025-02-01 15:40:00,Commercial,T-Junction,Dry,78,69,0,97,34,3.27,98,8,Moderate
+2025-02-01 15:50:00,School Zone,Roundabout,Wet,402,60,0,78,68,6.6,110,14,Blocked
+2025-02-01 16:00:00,Residential,Roundabout,Wet,367,70,1,86,23,7.4,82,11,Moderate
+2025-02-01 16:10:00,Residential,4-Way,Dry,92,17,1,68,68,8.31,62,12,Blocked
+2025-02-01 16:20:00,Commercial,T-Junction,Wet,91,99,0,66,8,6.71,51,2,Smooth
+2025-02-01 16:30:00,School Zone,Roundabout,Wet,119,74,1,73,51,7.66,109,8,Blocked
+2025-02-01 16:40:00,Residential,4-Way,Wet,136,82,1,67,7,3.54,53,12,Smooth
+2025-02-01 16:50:00,Commercial,4-Way,Wet,218,9,1,175,36,4.28,78,17,Moderate
+2025-02-01 17:00:00,Commercial,Roundabout,Under Construction,392,87,1,78,76,3.44,97,14,Blocked
+2025-02-01 17:10:00,School Zone,T-Junction,Under Construction,347,86,0,168,71,6.93,80,6,Blocked
+2025-02-01 17:20:00,Residential,Roundabout,Wet,237,65,1,136,24,3.7,58,6,Moderate
+2025-02-01 17:30:00,School Zone,4-Way,Under Construction,339,27,0,142,51,3.46,65,19,Blocked
+2025-02-01 17:40:00,Residential,4-Way,Dry,129,20,0,75,40,5.63,107,7,Moderate
+2025-02-01 17:50:00,Residential,4-Way,Under Construction,306,43,0,82,75,8.33,107,15,Blocked
+2025-02-01 18:00:00,Commercial,4-Way,Wet,271,57,1,94,62,4.54,79,14,Blocked
+2025-02-01 18:10:00,School Zone,4-Way,Wet,289,48,1,122,77,4.43,98,5,Blocked
+2025-02-01 18:20:00,Commercial,T-Junction,Dry,273,99,1,166,37,6.94,57,3,Moderate
+2025-02-01 18:30:00,Commercial,T-Junction,Under Construction,272,90,0,177,20,6.97,78,18,Moderate
+2025-02-01 18:40:00,Industrial,4-Way,Dry,89,49,1,149,68,3.29,75,3,Blocked
+2025-02-01 18:50:00,Industrial,Roundabout,Wet,108,51,0,150,18,6.79,73,13,Smooth
+2025-02-01 19:00:00,Residential,T-Junction,Wet,445,73,0,65,78,4.72,110,7,Blocked
+2025-02-01 19:10:00,Residential,T-Junction,Dry,437,82,1,119,76,7.1,89,15,Blocked
+2025-02-01 19:20:00,Industrial,Roundabout,Dry,435,89,0,128,33,6.97,53,11,Moderate
+2025-02-01 19:30:00,Residential,Roundabout,Dry,299,66,0,129,43,7.08,104,6,Moderate
+2025-02-01 19:40:00,Commercial,Roundabout,Under Construction,99,7,1,172,16,6.29,89,11,Smooth
+2025-02-01 19:50:00,Commercial,4-Way,Wet,382,25,1,84,61,7.38,71,16,Blocked
+2025-02-01 20:00:00,Commercial,4-Way,Dry,182,32,1,63,78,6.47,61,19,Blocked
+2025-02-01 20:10:00,Residential,Roundabout,Dry,403,83,0,126,20,3.02,51,4,Moderate
+2025-02-01 20:20:00,School Zone,Roundabout,Under Construction,160,8,0,134,60,3.67,92,18,Blocked
+2025-02-01 20:30:00,Residential,Roundabout,Under Construction,200,44,1,159,57,5.97,75,6,Blocked
+2025-02-01 20:40:00,Commercial,4-Way,Wet,282,98,0,128,38,4.37,92,3,Moderate
+2025-02-01 20:50:00,Industrial,T-Junction,Dry,197,119,1,91,59,7.02,82,2,Blocked
+2025-02-01 21:00:00,School Zone,4-Way,Wet,269,35,1,81,76,6.45,109,14,Blocked
+2025-02-01 21:10:00,Commercial,Roundabout,Under Construction,76,110,0,65,7,7.67,105,16,Smooth
+2025-02-01 21:20:00,Industrial,T-Junction,Under Construction,127,62,0,66,66,8.29,93,7,Blocked
+2025-02-01 21:30:00,Commercial,T-Junction,Dry,479,97,1,136,38,5.75,100,7,Moderate
+2025-02-01 21:40:00,Commercial,T-Junction,Dry,329,67,0,77,47,5.58,89,4,Moderate
+2025-02-01 21:50:00,School Zone,4-Way,Wet,285,9,0,67,48,7.44,77,2,Moderate
+2025-02-01 22:00:00,School Zone,T-Junction,Wet,275,76,1,164,48,2.74,69,1,Moderate
+2025-02-01 22:10:00,Commercial,T-Junction,Wet,371,19,1,169,72,4.0,80,3,Blocked
+2025-02-01 22:20:00,Commercial,Roundabout,Wet,50,30,1,77,20,6.71,61,3,Moderate
+2025-02-01 22:30:00,School Zone,T-Junction,Dry,447,57,1,72,79,3.35,64,15,Blocked
+2025-02-01 22:40:00,Residential,4-Way,Dry,433,39,1,151,21,7.96,91,13,Moderate
+2025-02-01 22:50:00,Industrial,Roundabout,Under Construction,466,92,1,171,24,4.34,101,6,Moderate
+2025-02-01 23:00:00,Commercial,Roundabout,Wet,446,82,0,125,39,7.19,71,12,Moderate
+2025-02-01 23:10:00,Industrial,4-Way,Dry,140,67,0,162,40,4.43,64,19,Moderate
+2025-02-01 23:20:00,School Zone,Roundabout,Wet,61,120,0,142,75,2.89,68,2,Blocked
+2025-02-01 23:30:00,Industrial,4-Way,Dry,177,105,1,71,34,6.14,91,19,Moderate
+2025-02-01 23:40:00,Commercial,4-Way,Dry,171,100,1,105,42,4.55,66,10,Moderate
+2025-02-01 23:50:00,Commercial,T-Junction,Under Construction,150,15,1,154,56,3.32,83,2,Blocked
+2025-02-02 00:00:00,Commercial,T-Junction,Wet,204,6,1,153,38,4.29,99,6,Moderate
+2025-02-02 00:10:00,School Zone,4-Way,Wet,102,28,0,136,17,4.98,91,20,Smooth
+2025-02-02 00:20:00,Residential,4-Way,Dry,230,115,1,167,74,7.01,67,2,Blocked
+2025-02-02 00:30:00,Commercial,T-Junction,Wet,222,10,1,154,48,6.64,73,0,Moderate
+2025-02-02 00:40:00,School Zone,4-Way,Under Construction,257,5,1,83,46,7.41,101,5,Moderate
+2025-02-02 00:50:00,Industrial,T-Junction,Under Construction,65,24,0,136,59,7.17,69,2,Blocked
+2025-02-02 01:00:00,Residential,Roundabout,Wet,448,17,1,179,71,5.1,65,15,Blocked
+2025-02-02 01:10:00,Commercial,T-Junction,Wet,174,67,1,156,75,6.2,98,14,Blocked
+2025-02-02 01:20:00,Industrial,Roundabout,Dry,247,105,1,81,11,5.74,104,9,Smooth
+2025-02-02 01:30:00,Residential,4-Way,Wet,467,11,0,104,45,7.02,99,18,Moderate
+2025-02-02 01:40:00,Residential,4-Way,Dry,448,93,1,73,6,7.89,79,19,Smooth
+2025-02-02 01:50:00,School Zone,T-Junction,Wet,83,41,1,117,27,7.43,108,1,Moderate
+2025-02-02 02:00:00,Commercial,T-Junction,Dry,243,72,1,160,46,3.11,72,14,Moderate
+2025-02-02 02:10:00,Commercial,T-Junction,Under Construction,166,79,0,151,19,2.54,98,5,Smooth
+2025-02-02 02:20:00,Industrial,Roundabout,Wet,411,33,1,148,52,6.91,103,3,Blocked
+2025-02-02 02:30:00,Industrial,Roundabout,Wet,350,55,0,115,14,4.01,57,11,Smooth
+2025-02-02 02:40:00,School Zone,T-Junction,Wet,140,19,0,164,11,7.99,94,3,Smooth
+2025-02-02 02:50:00,Residential,Roundabout,Dry,224,57,1,61,51,2.89,81,16,Blocked
+2025-02-02 03:00:00,School Zone,T-Junction,Dry,125,80,0,94,55,2.59,64,6,Blocked
+2025-02-02 03:10:00,Industrial,4-Way,Under Construction,115,81,1,106,6,3.55,71,4,Smooth
+2025-02-02 03:20:00,Residential,T-Junction,Wet,273,84,0,120,44,4.05,64,15,Moderate
+2025-02-02 03:30:00,Industrial,Roundabout,Dry,121,102,0,156,8,6.49,90,15,Smooth
+2025-02-02 03:40:00,Industrial,Roundabout,Dry,449,82,0,177,67,4.46,78,11,Blocked
+2025-02-02 03:50:00,Residential,4-Way,Under Construction,300,49,0,106,12,4.71,50,1,Smooth
+2025-02-02 04:00:00,Residential,T-Junction,Wet,277,54,1,139,9,3.0,65,17,Smooth
+2025-02-02 04:10:00,Industrial,Roundabout,Dry,374,64,0,149,27,8.1,79,15,Moderate
+2025-02-02 04:20:00,Industrial,4-Way,Under Construction,100,66,0,83,56,4.21,61,15,Blocked
+2025-02-02 04:30:00,School Zone,Roundabout,Under Construction,134,33,0,106,34,4.58,107,17,Moderate
+2025-02-02 04:40:00,School Zone,Roundabout,Dry,207,46,0,71,80,4.42,88,14,Blocked
+2025-02-02 04:50:00,School Zone,Roundabout,Dry,154,10,1,174,66,5.72,65,17,Blocked
+2025-02-02 05:00:00,Industrial,4-Way,Wet,254,47,1,118,45,4.13,88,6,Moderate
+2025-02-02 05:10:00,Industrial,Roundabout,Dry,422,48,0,83,42,3.88,53,9,Moderate
+2025-02-02 05:20:00,School Zone,Roundabout,Dry,349,82,1,99,32,3.21,51,1,Moderate
+2025-02-02 05:30:00,Residential,Roundabout,Under Construction,101,51,0,98,79,5.08,93,3,Blocked
+2025-02-02 05:40:00,School Zone,Roundabout,Under Construction,236,97,0,145,60,6.17,60,11,Blocked
+2025-02-02 05:50:00,Residential,Roundabout,Wet,160,97,0,120,15,6.49,107,12,Smooth
+2025-02-02 06:00:00,Industrial,T-Junction,Under Construction,198,120,0,88,57,8.11,100,6,Blocked
+2025-02-02 06:10:00,Commercial,Roundabout,Under Construction,488,105,0,176,73,4.62,79,4,Blocked
+2025-02-02 06:20:00,Commercial,4-Way,Wet,195,58,1,87,6,7.52,89,7,Smooth
+2025-02-02 06:30:00,Commercial,Roundabout,Under Construction,476,57,0,92,40,3.44,69,8,Moderate
+2025-02-02 06:40:00,Residential,Roundabout,Wet,199,116,1,171,40,7.39,104,10,Moderate
+2025-02-02 06:50:00,Commercial,4-Way,Wet,242,47,1,68,27,5.54,102,15,Moderate
+2025-02-02 07:00:00,School Zone,Roundabout,Under Construction,486,55,0,80,50,8.09,106,3,Blocked
+2025-02-02 07:10:00,School Zone,4-Way,Dry,410,18,1,91,15,5.93,91,10,Smooth
+2025-02-02 07:20:00,Commercial,4-Way,Dry,471,59,1,178,41,7.77,52,14,Moderate
+2025-02-02 07:30:00,Industrial,T-Junction,Wet,301,29,0,93,24,6.48,67,18,Moderate
+2025-02-02 07:40:00,School Zone,Roundabout,Under Construction,267,98,1,87,20,4.26,78,7,Moderate
+2025-02-02 07:50:00,Industrial,Roundabout,Dry,283,110,0,66,74,4.14,54,12,Blocked
+2025-02-02 08:00:00,School Zone,Roundabout,Under Construction,216,92,1,130,56,4.78,71,4,Blocked
+2025-02-02 08:10:00,Industrial,T-Junction,Under Construction,302,81,1,106,77,4.18,70,2,Blocked
+2025-02-02 08:20:00,Residential,Roundabout,Wet,194,38,1,139,39,6.47,52,12,Moderate
+2025-02-02 08:30:00,Industrial,T-Junction,Wet,228,45,0,71,51,3.24,84,2,Blocked
+2025-02-02 08:40:00,School Zone,Roundabout,Under Construction,118,118,0,179,12,5.16,103,1,Smooth
+2025-02-02 08:50:00,Residential,Roundabout,Dry,393,105,1,62,10,6.27,78,10,Smooth
+2025-02-02 09:00:00,School Zone,Roundabout,Dry,227,82,1,177,78,5.92,52,16,Blocked
+2025-02-02 09:10:00,Commercial,4-Way,Wet,127,26,0,107,5,4.11,83,4,Smooth
+2025-02-02 09:20:00,Residential,4-Way,Wet,314,83,0,135,79,4.98,61,11,Blocked
+2025-02-02 09:30:00,Residential,Roundabout,Wet,88,80,1,145,32,3.86,74,13,Moderate
+2025-02-02 09:40:00,School Zone,4-Way,Wet,225,11,0,122,57,7.4,76,18,Blocked
+2025-02-02 09:50:00,School Zone,Roundabout,Wet,344,84,1,150,55,4.3,83,0,Blocked
+2025-02-02 10:00:00,Residential,Roundabout,Wet,369,74,1,133,22,6.86,64,1,Moderate
+2025-02-02 10:10:00,Residential,Roundabout,Dry,479,87,1,103,6,5.77,74,5,Smooth
+2025-02-02 10:20:00,Residential,T-Junction,Wet,446,66,1,153,59,6.38,53,11,Blocked
+2025-02-02 10:30:00,Commercial,T-Junction,Under Construction,276,89,0,114,79,5.6,56,14,Blocked
+2025-02-02 10:40:00,Commercial,T-Junction,Wet,117,92,0,140,67,7.62,62,1,Blocked
+2025-02-02 10:50:00,Industrial,T-Junction,Dry,376,11,0,119,49,8.31,94,9,Moderate
+2025-02-02 11:00:00,Industrial,Roundabout,Wet,425,9,0,165,21,5.07,87,10,Moderate
+2025-02-02 11:10:00,Residential,T-Junction,Dry,78,18,0,85,26,7.98,105,12,Moderate
+2025-02-02 11:20:00,Industrial,T-Junction,Under Construction,255,93,1,144,67,7.48,87,7,Blocked
+2025-02-02 11:30:00,School Zone,4-Way,Dry,413,6,0,128,24,6.75,96,6,Moderate
+2025-02-02 11:40:00,Commercial,Roundabout,Under Construction,284,100,0,78,78,7.41,93,3,Blocked
+2025-02-02 11:50:00,Commercial,T-Junction,Under Construction,264,20,0,66,8,3.39,80,1,Smooth
+2025-02-02 12:00:00,Commercial,4-Way,Under Construction,223,55,1,173,52,3.67,103,10,Blocked
+2025-02-02 12:10:00,Industrial,4-Way,Wet,174,23,0,95,26,4.78,110,15,Moderate
+2025-02-02 12:20:00,Industrial,Roundabout,Under Construction,88,72,1,81,9,6.12,107,17,Smooth
+2025-02-02 12:30:00,Commercial,Roundabout,Under Construction,440,61,0,145,67,6.51,72,4,Blocked
+2025-02-02 12:40:00,Industrial,4-Way,Under Construction,383,18,1,138,20,4.77,67,5,Moderate
+2025-02-02 12:50:00,Commercial,4-Way,Wet,399,105,0,158,34,6.71,59,9,Moderate
+2025-02-02 13:00:00,Commercial,Roundabout,Dry,181,99,1,100,24,7.46,91,2,Moderate
+2025-02-02 13:10:00,Industrial,T-Junction,Under Construction,90,99,0,104,80,7.97,102,15,Blocked
+2025-02-02 13:20:00,Residential,Roundabout,Under Construction,397,47,0,164,15,7.39,84,5,Smooth
+2025-02-02 13:30:00,Commercial,Roundabout,Under Construction,198,62,1,97,65,4.2,64,4,Blocked
+2025-02-02 13:40:00,Residential,4-Way,Wet,435,10,1,146,24,7.34,52,20,Moderate
+2025-02-02 13:50:00,Industrial,T-Junction,Wet,150,89,1,115,59,6.45,85,13,Blocked
+2025-02-02 14:00:00,Commercial,4-Way,Dry,259,64,1,98,44,4.72,61,1,Moderate
+2025-02-02 14:10:00,Commercial,T-Junction,Wet,320,75,1,78,10,2.56,56,1,Smooth
+2025-02-02 14:20:00,School Zone,4-Way,Dry,93,60,1,157,50,4.34,81,3,Blocked
+2025-02-02 14:30:00,Residential,4-Way,Dry,430,36,1,126,57,4.14,80,5,Blocked
+2025-02-02 14:40:00,Industrial,Roundabout,Under Construction,317,60,1,72,12,6.39,87,15,Smooth
+2025-02-02 14:50:00,Industrial,4-Way,Wet,78,105,0,178,64,4.66,85,3,Blocked
+2025-02-02 15:00:00,Commercial,Roundabout,Dry,325,56,1,125,55,2.61,106,11,Blocked
+2025-02-02 15:10:00,Commercial,4-Way,Dry,298,49,1,123,62,6.41,94,8,Blocked
+2025-02-02 15:20:00,Commercial,T-Junction,Dry,372,38,0,141,53,4.44,83,5,Blocked
+2025-02-02 15:30:00,School Zone,Roundabout,Wet,476,26,1,136,56,6.55,109,7,Blocked
+2025-02-02 15:40:00,Commercial,Roundabout,Dry,396,20,1,107,50,2.54,63,16,Blocked
+2025-02-02 15:50:00,Residential,Roundabout,Dry,256,104,1,104,72,6.4,77,15,Blocked
+2025-02-02 16:00:00,Commercial,T-Junction,Wet,456,51,1,167,8,4.93,67,15,Smooth
+2025-02-02 16:10:00,School Zone,4-Way,Dry,305,36,0,93,56,7.47,82,1,Blocked
+2025-02-02 16:20:00,Residential,T-Junction,Under Construction,233,59,0,98,36,5.04,54,19,Moderate
+2025-02-02 16:30:00,Residential,4-Way,Dry,450,49,1,77,51,2.59,70,4,Blocked
+2025-02-02 16:40:00,School Zone,T-Junction,Dry,397,69,0,163,77,8.05,85,19,Blocked
+2025-02-02 16:50:00,School Zone,T-Junction,Under Construction,96,96,0,176,36,7.55,95,16,Moderate
+2025-02-02 17:00:00,Residential,4-Way,Dry,93,93,1,174,49,4.01,64,15,Moderate
+2025-02-02 17:10:00,Residential,T-Junction,Under Construction,498,72,0,136,64,4.43,69,13,Blocked
+2025-02-02 17:20:00,Residential,T-Junction,Dry,272,67,0,95,49,8.11,92,11,Moderate
+2025-02-02 17:30:00,Commercial,Roundabout,Under Construction,295,109,1,121,6,5.76,86,20,Smooth
+2025-02-02 17:40:00,School Zone,T-Junction,Wet,262,85,1,135,73,5.48,68,8,Blocked
+2025-02-02 17:50:00,Residential,4-Way,Wet,317,9,0,105,18,2.71,54,10,Smooth
+2025-02-02 18:00:00,Residential,4-Way,Under Construction,405,69,1,151,21,2.72,90,0,Moderate
+2025-02-02 18:10:00,Commercial,Roundabout,Wet,408,77,1,69,24,3.68,74,4,Moderate
+2025-02-02 18:20:00,Commercial,4-Way,Under Construction,261,16,0,75,26,3.08,74,17,Moderate
+2025-02-02 18:30:00,Residential,T-Junction,Dry,352,10,0,175,36,6.28,84,15,Moderate
+2025-02-02 18:40:00,Commercial,Roundabout,Under Construction,457,69,0,152,41,4.85,88,10,Moderate
+2025-02-02 18:50:00,Residential,4-Way,Wet,412,53,0,75,59,6.6,105,16,Blocked
+2025-02-02 19:00:00,Residential,Roundabout,Dry,276,41,1,169,27,8.18,99,17,Moderate
+2025-02-02 19:10:00,School Zone,T-Junction,Under Construction,346,11,0,161,34,4.52,81,12,Moderate
+2025-02-02 19:20:00,Residential,4-Way,Wet,61,105,0,121,32,7.19,79,20,Moderate
+2025-02-02 19:30:00,Commercial,4-Way,Dry,453,61,1,144,38,3.93,106,7,Moderate
+2025-02-02 19:40:00,Industrial,T-Junction,Dry,244,10,1,101,49,7.98,52,9,Moderate
+2025-02-02 19:50:00,Industrial,Roundabout,Wet,412,37,1,151,70,7.38,92,14,Blocked
+2025-02-02 20:00:00,School Zone,T-Junction,Wet,120,28,0,178,17,7.02,107,16,Smooth
+2025-02-02 20:10:00,Industrial,Roundabout,Wet,229,89,0,173,41,6.98,83,5,Moderate
+2025-02-02 20:20:00,Residential,4-Way,Dry,75,52,0,126,74,6.67,84,4,Blocked
+2025-02-02 20:30:00,Industrial,4-Way,Under Construction,242,35,0,105,36,7.19,56,17,Moderate
+2025-02-02 20:40:00,School Zone,T-Junction,Wet,384,70,0,97,36,8.24,92,7,Moderate
+2025-02-02 20:50:00,School Zone,Roundabout,Under Construction,60,41,1,107,53,6.89,107,1,Blocked
+2025-02-02 21:00:00,Residential,T-Junction,Under Construction,458,95,1,110,33,5.96,92,10,Moderate
+2025-02-02 21:10:00,Commercial,Roundabout,Dry,462,59,1,95,64,2.77,52,13,Blocked
+2025-02-02 21:20:00,School Zone,Roundabout,Wet,244,6,1,82,10,7.66,107,10,Smooth
+2025-02-02 21:30:00,School Zone,Roundabout,Wet,469,35,0,166,65,5.14,69,20,Blocked
+2025-02-02 21:40:00,Industrial,Roundabout,Dry,170,57,0,79,43,7.39,101,3,Moderate
+2025-02-02 21:50:00,Industrial,T-Junction,Under Construction,480,74,0,145,78,4.71,61,5,Blocked
+2025-02-02 22:00:00,Residential,T-Junction,Wet,243,66,0,155,45,3.99,110,6,Moderate
+2025-02-02 22:10:00,Industrial,T-Junction,Dry,121,108,1,115,13,8.4,57,7,Smooth
+2025-02-02 22:20:00,Commercial,T-Junction,Under Construction,400,94,1,83,41,7.16,53,3,Moderate
+2025-02-02 22:30:00,Industrial,4-Way,Under Construction,117,43,1,154,57,6.88,66,13,Blocked
+2025-02-02 22:40:00,School Zone,4-Way,Wet,272,17,0,145,74,5.21,57,2,Blocked
+2025-02-02 22:50:00,School Zone,Roundabout,Under Construction,440,24,1,135,63,8.18,88,7,Blocked
+2025-02-02 23:00:00,Commercial,Roundabout,Wet,405,49,1,164,73,4.74,91,11,Blocked
+2025-02-02 23:10:00,School Zone,4-Way,Under Construction,270,45,0,176,24,5.65,81,0,Moderate
+2025-02-02 23:20:00,Commercial,T-Junction,Wet,148,89,1,70,15,6.84,81,18,Smooth
+2025-02-02 23:30:00,Industrial,T-Junction,Under Construction,92,63,0,103,55,4.58,102,7,Blocked
+2025-02-02 23:40:00,Commercial,T-Junction,Under Construction,495,80,0,101,11,3.49,69,20,Smooth
+2025-02-02 23:50:00,Commercial,T-Junction,Under Construction,491,88,0,80,41,8.46,78,17,Moderate
+2025-02-03 00:00:00,Residential,T-Junction,Under Construction,477,70,0,144,7,2.52,93,15,Smooth
+2025-02-03 00:10:00,Residential,4-Way,Dry,97,120,1,132,70,8.26,107,13,Blocked
+2025-02-03 00:20:00,Industrial,T-Junction,Wet,95,87,0,71,13,4.93,79,7,Smooth
+2025-02-03 00:30:00,Residential,T-Junction,Wet,66,8,1,166,6,3.11,100,7,Smooth
+2025-02-03 00:40:00,Industrial,T-Junction,Under Construction,268,55,1,168,25,8.16,99,15,Moderate
+2025-02-03 00:50:00,Residential,T-Junction,Wet,269,8,0,124,17,8.13,97,20,Smooth
+2025-02-03 01:00:00,Industrial,Roundabout,Under Construction,290,30,0,125,35,3.71,79,13,Moderate
+2025-02-03 01:10:00,School Zone,Roundabout,Under Construction,108,106,0,112,22,7.29,51,5,Moderate
+2025-02-03 01:20:00,Residential,T-Junction,Dry,123,85,0,74,70,8.04,51,19,Blocked
+2025-02-03 01:30:00,Industrial,4-Way,Under Construction,469,47,0,93,59,5.77,84,13,Blocked
+2025-02-03 01:40:00,School Zone,4-Way,Under Construction,188,21,1,164,69,3.15,85,14,Blocked
+2025-02-03 01:50:00,Residential,T-Junction,Under Construction,199,100,0,131,63,7.35,82,17,Blocked
+2025-02-03 02:00:00,Commercial,Roundabout,Under Construction,446,47,0,178,40,2.53,53,0,Moderate
+2025-02-03 02:10:00,Commercial,Roundabout,Wet,328,71,1,96,22,5.11,95,13,Moderate
+2025-02-03 02:20:00,School Zone,T-Junction,Wet,361,105,1,152,41,5.36,85,9,Moderate
+2025-02-03 02:30:00,Industrial,Roundabout,Dry,250,31,1,148,30,7.45,78,14,Moderate
+2025-02-03 02:40:00,Residential,Roundabout,Under Construction,155,47,1,163,12,6.91,70,10,Smooth
+2025-02-03 02:50:00,Industrial,4-Way,Under Construction,435,80,1,81,28,5.35,65,12,Moderate
+2025-02-03 03:00:00,School Zone,4-Way,Wet,76,39,1,173,21,7.24,88,4,Moderate
+2025-02-03 03:10:00,Residential,Roundabout,Wet,94,43,0,102,10,6.57,108,6,Smooth
+2025-02-03 03:20:00,Industrial,T-Junction,Under Construction,389,28,0,147,78,2.61,68,15,Blocked
+2025-02-03 03:30:00,Industrial,4-Way,Wet,196,107,0,130,7,7.58,53,10,Smooth
+2025-02-03 03:40:00,School Zone,4-Way,Dry,137,5,0,153,54,5.07,89,11,Blocked
+2025-02-03 03:50:00,Residential,4-Way,Under Construction,356,87,1,135,61,2.52,82,9,Blocked
+2025-02-03 04:00:00,School Zone,Roundabout,Under Construction,254,58,0,151,17,3.22,63,20,Smooth
+2025-02-03 04:10:00,Residential,4-Way,Under Construction,159,87,0,118,63,5.15,68,16,Blocked
+2025-02-03 04:20:00,School Zone,Roundabout,Wet,332,73,0,105,20,8.31,84,9,Moderate
+2025-02-03 04:30:00,Industrial,Roundabout,Under Construction,340,58,0,157,60,6.91,63,2,Blocked
+2025-02-03 04:40:00,Residential,T-Junction,Wet,421,115,0,81,7,3.6,80,8,Smooth
+2025-02-03 04:50:00,School Zone,Roundabout,Wet,196,65,1,87,80,2.99,102,3,Blocked
+2025-02-03 05:00:00,Industrial,4-Way,Under Construction,487,114,1,78,49,7.95,75,7,Moderate
+2025-02-03 05:10:00,School Zone,T-Junction,Under Construction,477,80,0,117,18,7.85,107,13,Smooth
+2025-02-03 05:20:00,Residential,4-Way,Dry,85,28,0,177,41,5.99,59,3,Moderate
+2025-02-03 05:30:00,School Zone,T-Junction,Under Construction,168,113,0,152,61,3.87,98,7,Blocked
+2025-02-03 05:40:00,School Zone,Roundabout,Wet,148,25,0,129,18,6.35,70,8,Smooth
+2025-02-03 05:50:00,Residential,4-Way,Dry,381,30,0,129,73,3.87,50,0,Blocked
+2025-02-03 06:00:00,School Zone,T-Junction,Wet,209,90,0,76,24,6.79,58,18,Moderate
+2025-02-03 06:10:00,Commercial,4-Way,Dry,292,63,1,114,41,6.33,69,14,Moderate
+2025-02-03 06:20:00,School Zone,T-Junction,Wet,142,23,1,88,35,4.43,64,2,Moderate
+2025-02-03 06:30:00,School Zone,Roundabout,Under Construction,496,117,0,122,41,3.36,58,13,Moderate
+2025-02-03 06:40:00,Industrial,T-Junction,Wet,239,89,1,89,51,8.36,106,15,Blocked
+2025-02-03 06:50:00,Residential,Roundabout,Dry,499,99,0,172,39,7.71,68,9,Moderate
+2025-02-03 07:00:00,Commercial,Roundabout,Under Construction,215,106,0,88,62,7.68,105,7,Blocked
+2025-02-03 07:10:00,School Zone,4-Way,Under Construction,492,35,0,104,54,7.88,68,20,Blocked
+2025-02-03 07:20:00,School Zone,Roundabout,Under Construction,178,53,0,96,67,7.97,78,15,Blocked
+2025-02-03 07:30:00,Industrial,Roundabout,Dry,318,15,0,149,52,3.7,88,2,Blocked
+2025-02-03 07:40:00,Commercial,Roundabout,Under Construction,96,97,0,150,76,5.38,101,16,Blocked
+2025-02-03 07:50:00,Industrial,T-Junction,Wet,124,23,0,162,40,6.21,68,1,Moderate
+2025-02-03 08:00:00,Commercial,T-Junction,Wet,486,76,0,114,70,2.74,106,5,Blocked
+2025-02-03 08:10:00,Residential,4-Way,Under Construction,433,117,1,156,72,2.63,82,19,Blocked
+2025-02-03 08:20:00,Residential,T-Junction,Wet,199,25,1,171,33,6.09,67,17,Moderate
+2025-02-03 08:30:00,Residential,4-Way,Dry,499,97,1,157,33,5.95,56,19,Moderate
+2025-02-03 08:40:00,Commercial,Roundabout,Wet,395,55,0,152,61,5.63,78,7,Blocked
+2025-02-03 08:50:00,School Zone,Roundabout,Wet,327,89,1,145,22,5.48,75,12,Moderate
+2025-02-03 09:00:00,Residential,4-Way,Wet,239,39,1,97,25,4.52,62,13,Moderate
+2025-02-03 09:10:00,Commercial,4-Way,Dry,203,28,0,97,6,2.54,88,12,Smooth
+2025-02-03 09:20:00,Commercial,Roundabout,Wet,240,77,1,178,54,4.26,106,11,Blocked
+2025-02-03 09:30:00,Residential,T-Junction,Dry,494,48,0,102,70,3.91,106,10,Blocked
+2025-02-03 09:40:00,Industrial,T-Junction,Under Construction,115,33,0,93,40,2.78,83,20,Moderate
+2025-02-03 09:50:00,School Zone,4-Way,Under Construction,362,62,1,80,50,7.86,104,11,Blocked
+2025-02-03 10:00:00,School Zone,4-Way,Dry,225,34,1,106,53,3.0,81,10,Blocked
+2025-02-03 10:10:00,Industrial,Roundabout,Wet,49,45,1,86,15,6.69,90,15,Smooth
+2025-02-03 10:20:00,School Zone,4-Way,Wet,245,82,0,83,66,3.87,76,1,Blocked
+2025-02-03 10:30:00,Residential,4-Way,Dry,231,83,0,95,41,6.44,80,6,Moderate
+2025-02-03 10:40:00,School Zone,Roundabout,Under Construction,71,38,1,122,5,5.62,86,2,Smooth
+2025-02-03 10:50:00,Commercial,4-Way,Dry,228,6,0,152,48,5.53,68,9,Moderate
+2025-02-03 11:00:00,Residential,Roundabout,Wet,254,55,0,168,68,8.25,56,16,Blocked
+2025-02-03 11:10:00,School Zone,Roundabout,Wet,379,115,1,179,42,6.53,50,16,Moderate
+2025-02-03 11:20:00,School Zone,4-Way,Dry,397,78,1,93,49,3.93,62,18,Moderate
+2025-02-03 11:30:00,Residential,Roundabout,Under Construction,365,26,1,68,14,5.6,67,0,Smooth
+2025-02-03 11:40:00,Commercial,Roundabout,Wet,322,35,0,119,54,7.55,90,18,Blocked
+2025-02-03 11:50:00,School Zone,4-Way,Wet,397,118,1,115,33,3.62,74,9,Moderate
+2025-02-03 12:00:00,Residential,T-Junction,Dry,481,98,0,85,16,7.63,84,10,Smooth
+2025-02-03 12:10:00,School Zone,T-Junction,Dry,257,113,0,124,38,8.08,98,13,Moderate
+2025-02-03 12:20:00,Industrial,T-Junction,Wet,266,69,0,105,56,4.92,88,7,Blocked
+2025-02-03 12:30:00,Commercial,4-Way,Dry,331,37,1,119,56,7.76,83,8,Blocked
+2025-02-03 12:40:00,Industrial,Roundabout,Dry,89,20,0,130,31,8.23,103,19,Moderate
+2025-02-03 12:50:00,Industrial,T-Junction,Dry,320,56,0,126,17,2.82,62,0,Smooth
+2025-02-03 13:00:00,Commercial,T-Junction,Dry,468,118,1,115,47,3.5,55,1,Moderate
+2025-02-03 13:10:00,School Zone,T-Junction,Under Construction,257,90,0,78,35,6.92,57,2,Moderate
+2025-02-03 13:20:00,Commercial,T-Junction,Under Construction,340,46,1,82,48,3.0,78,11,Moderate
+2025-02-03 13:30:00,Residential,T-Junction,Dry,356,31,0,103,16,3.81,67,6,Smooth
+2025-02-03 13:40:00,Residential,4-Way,Under Construction,331,23,0,78,8,3.48,55,15,Smooth
+2025-02-03 13:50:00,Residential,T-Junction,Wet,321,77,0,162,46,3.51,93,12,Moderate
+2025-02-03 14:00:00,Commercial,T-Junction,Under Construction,155,70,1,63,51,6.48,110,5,Blocked
+2025-02-03 14:10:00,Commercial,Roundabout,Dry,296,104,1,147,65,3.28,55,20,Blocked
+2025-02-03 14:20:00,Industrial,Roundabout,Under Construction,211,21,0,114,73,8.4,91,12,Blocked
+2025-02-03 14:30:00,Industrial,Roundabout,Dry,403,11,0,76,43,8.0,67,16,Moderate
+2025-02-03 14:40:00,Commercial,Roundabout,Dry,276,25,0,126,29,7.65,101,15,Moderate
+2025-02-03 14:50:00,Commercial,T-Junction,Under Construction,258,53,0,97,71,4.18,105,18,Blocked
+2025-02-03 15:00:00,Residential,Roundabout,Dry,418,120,0,143,39,8.32,71,11,Moderate
+2025-02-03 15:10:00,School Zone,T-Junction,Dry,389,41,1,109,30,8.46,104,12,Moderate
+2025-02-03 15:20:00,Industrial,4-Way,Under Construction,487,47,1,144,25,3.87,92,2,Moderate
+2025-02-03 15:30:00,Commercial,Roundabout,Dry,401,27,0,162,67,4.16,99,0,Blocked
+2025-02-03 15:40:00,School Zone,T-Junction,Under Construction,51,45,0,166,14,2.5,53,6,Smooth
+2025-02-03 15:50:00,School Zone,T-Junction,Dry,390,85,0,61,25,3.68,72,6,Moderate
+2025-02-03 16:00:00,School Zone,4-Way,Wet,365,50,0,90,29,7.89,72,4,Moderate
+2025-02-03 16:10:00,Industrial,Roundabout,Under Construction,382,30,1,132,45,5.45,107,13,Moderate
+2025-02-03 16:20:00,Residential,4-Way,Dry,393,20,1,69,77,3.06,89,5,Blocked
+2025-02-03 16:30:00,Industrial,Roundabout,Under Construction,487,65,0,174,22,4.07,52,2,Moderate
+2025-02-03 16:40:00,School Zone,Roundabout,Dry,290,88,0,159,53,6.46,98,3,Blocked
+2025-02-03 16:50:00,School Zone,4-Way,Dry,85,39,0,93,19,4.2,61,11,Smooth
+2025-02-03 17:00:00,School Zone,Roundabout,Wet,191,17,0,154,37,3.54,96,13,Moderate
+2025-02-03 17:10:00,Residential,T-Junction,Dry,456,80,1,81,44,7.44,72,4,Moderate
+2025-02-03 17:20:00,Industrial,Roundabout,Dry,306,79,0,126,5,4.84,64,5,Smooth
+2025-02-03 17:30:00,Residential,4-Way,Dry,296,12,1,76,30,2.55,108,8,Moderate
+2025-02-03 17:40:00,Commercial,Roundabout,Dry,198,35,0,149,70,4.26,64,2,Blocked
+2025-02-03 17:50:00,School Zone,4-Way,Wet,173,103,0,174,10,8.33,52,0,Smooth
+2025-02-03 18:00:00,Residential,Roundabout,Dry,444,51,0,138,21,6.15,96,3,Moderate
+2025-02-03 18:10:00,Industrial,T-Junction,Wet,352,87,0,177,18,6.89,78,4,Smooth
+2025-02-03 18:20:00,Commercial,4-Way,Under Construction,229,86,0,89,55,5.55,104,13,Blocked
+2025-02-03 18:30:00,Commercial,Roundabout,Under Construction,255,59,1,87,46,3.79,94,3,Moderate
+2025-02-03 18:40:00,Residential,T-Junction,Dry,98,64,0,143,41,6.13,65,0,Moderate
+2025-02-03 18:50:00,Residential,4-Way,Under Construction,214,22,1,110,71,7.49,83,11,Blocked
+2025-02-03 19:00:00,School Zone,T-Junction,Dry,273,74,1,77,60,6.76,59,9,Blocked
+2025-02-03 19:10:00,Industrial,T-Junction,Wet,261,61,1,153,80,6.5,80,13,Blocked
+2025-02-03 19:20:00,Residential,4-Way,Dry,495,65,1,75,68,6.94,55,19,Blocked
+2025-02-03 19:30:00,Commercial,T-Junction,Wet,238,23,0,143,13,5.8,70,2,Smooth
+2025-02-03 19:40:00,School Zone,Roundabout,Wet,148,10,0,103,26,7.57,104,12,Moderate
+2025-02-03 19:50:00,Commercial,Roundabout,Under Construction,190,11,0,91,51,6.93,67,18,Blocked
+2025-02-03 20:00:00,Commercial,Roundabout,Wet,199,25,1,175,43,7.31,88,11,Moderate
+2025-02-03 20:10:00,School Zone,Roundabout,Dry,64,38,0,109,55,5.0,86,11,Blocked
+2025-02-03 20:20:00,Residential,4-Way,Wet,149,93,1,93,33,5.9,96,15,Moderate
+2025-02-03 20:30:00,Commercial,4-Way,Under Construction,56,18,1,106,50,6.47,107,6,Blocked
+2025-02-03 20:40:00,Industrial,Roundabout,Under Construction,74,12,1,98,5,7.03,63,4,Smooth
+2025-02-03 20:50:00,Commercial,4-Way,Under Construction,412,47,1,69,72,2.59,71,13,Blocked
+2025-02-03 21:00:00,School Zone,4-Way,Dry,419,104,1,64,14,7.54,72,20,Smooth
+2025-02-03 21:10:00,Commercial,4-Way,Wet,152,46,0,115,6,4.03,85,8,Smooth
+2025-02-03 21:20:00,Industrial,T-Junction,Wet,499,77,1,72,25,6.5,74,1,Moderate
+2025-02-03 21:30:00,Residential,4-Way,Dry,241,10,0,150,8,3.22,86,9,Smooth
+2025-02-03 21:40:00,Commercial,4-Way,Under Construction,257,89,1,97,72,6.01,53,6,Blocked
+2025-02-03 21:50:00,School Zone,Roundabout,Dry,144,20,1,167,80,6.52,106,10,Blocked
+2025-02-03 22:00:00,Commercial,4-Way,Under Construction,284,70,1,159,19,6.47,62,13,Smooth
+2025-02-03 22:10:00,Commercial,Roundabout,Under Construction,90,25,1,172,49,5.65,52,3,Moderate
+2025-02-03 22:20:00,School Zone,4-Way,Under Construction,423,10,1,65,29,7.6,73,3,Moderate
+2025-02-03 22:30:00,School Zone,T-Junction,Dry,336,68,1,70,53,8.41,67,9,Blocked
+2025-02-03 22:40:00,Industrial,4-Way,Dry,162,96,0,106,59,6.35,107,19,Blocked
+2025-02-03 22:50:00,School Zone,Roundabout,Wet,107,90,1,176,30,8.04,77,6,Moderate
+2025-02-03 23:00:00,School Zone,T-Junction,Dry,499,41,1,165,65,4.43,92,17,Blocked
+2025-02-03 23:10:00,Residential,T-Junction,Dry,378,92,1,100,9,3.92,73,18,Smooth
+2025-02-03 23:20:00,School Zone,4-Way,Wet,477,58,1,105,31,2.83,103,7,Moderate
+2025-02-03 23:30:00,Industrial,4-Way,Wet,381,83,1,147,79,5.26,103,15,Blocked
+2025-02-03 23:40:00,School Zone,Roundabout,Under Construction,359,101,1,78,46,6.51,102,4,Moderate
+2025-02-03 23:50:00,Commercial,T-Junction,Wet,204,101,1,129,63,2.61,93,13,Blocked
+2025-02-04 00:00:00,Residential,T-Junction,Wet,326,59,1,115,79,3.65,65,0,Blocked
+2025-02-04 00:10:00,Commercial,4-Way,Dry,200,59,1,180,6,6.85,72,15,Smooth
+2025-02-04 00:20:00,Commercial,Roundabout,Under Construction,419,99,0,78,61,6.76,69,18,Blocked
+2025-02-04 00:30:00,Residential,4-Way,Dry,176,109,0,87,10,6.23,63,6,Smooth
+2025-02-04 00:40:00,Residential,T-Junction,Wet,203,11,0,92,15,2.84,73,2,Smooth
+2025-02-04 00:50:00,Residential,Roundabout,Dry,92,29,1,126,38,6.21,60,20,Moderate
+2025-02-04 01:00:00,Industrial,Roundabout,Under Construction,210,5,0,72,66,3.11,61,16,Blocked
+2025-02-04 01:10:00,School Zone,4-Way,Wet,449,117,1,66,16,6.8,103,6,Smooth
+2025-02-04 01:20:00,Industrial,Roundabout,Under Construction,192,17,0,79,15,5.15,76,13,Smooth
+2025-02-04 01:30:00,Residential,4-Way,Under Construction,348,96,0,127,72,8.17,90,3,Blocked
+2025-02-04 01:40:00,Residential,T-Junction,Under Construction,367,74,0,61,68,6.56,85,7,Blocked
+2025-02-04 01:50:00,Industrial,Roundabout,Wet,205,69,1,150,33,7.05,62,12,Moderate
+2025-02-04 02:00:00,Industrial,T-Junction,Under Construction,498,44,0,173,55,7.17,66,4,Blocked
+2025-02-04 02:10:00,Residential,4-Way,Dry,244,114,1,96,51,5.72,91,19,Blocked
+2025-02-04 02:20:00,Residential,4-Way,Under Construction,433,99,0,121,34,3.58,56,8,Moderate
+2025-02-04 02:30:00,Industrial,4-Way,Under Construction,381,95,1,140,47,4.46,105,6,Moderate
+2025-02-04 02:40:00,School Zone,T-Junction,Wet,357,60,1,135,36,7.88,67,1,Moderate
+2025-02-04 02:50:00,Industrial,4-Way,Dry,63,114,0,101,19,7.82,71,11,Smooth
+2025-02-04 03:00:00,Industrial,4-Way,Wet,119,15,1,106,39,4.48,65,17,Moderate
+2025-02-04 03:10:00,Commercial,Roundabout,Under Construction,438,56,0,113,6,4.01,110,20,Smooth
+2025-02-04 03:20:00,Commercial,Roundabout,Dry,280,107,1,66,34,7.68,52,1,Moderate
+2025-02-04 03:30:00,Residential,Roundabout,Dry,212,56,0,142,55,3.82,80,20,Blocked
+2025-02-04 03:40:00,Industrial,T-Junction,Dry,257,41,0,112,6,3.79,79,8,Smooth
+2025-02-04 03:50:00,Residential,T-Junction,Under Construction,452,84,1,98,47,3.0,96,18,Moderate
+2025-02-04 04:00:00,School Zone,T-Junction,Wet,477,71,1,162,53,4.11,105,7,Blocked
+2025-02-04 04:10:00,Industrial,4-Way,Under Construction,108,70,0,85,48,5.16,103,13,Moderate
+2025-02-04 04:20:00,Residential,T-Junction,Wet,415,116,0,76,5,2.6,105,13,Smooth
+2025-02-04 04:30:00,Residential,T-Junction,Wet,74,65,1,72,56,7.7,54,16,Blocked
+2025-02-04 04:40:00,Residential,T-Junction,Dry,355,84,1,139,74,6.41,92,1,Blocked
+2025-02-04 04:50:00,Industrial,Roundabout,Wet,291,21,0,66,44,2.54,94,14,Moderate
+2025-02-04 05:00:00,Commercial,Roundabout,Dry,118,22,1,161,16,5.9,65,3,Smooth
+2025-02-04 05:10:00,Commercial,4-Way,Dry,328,102,0,144,69,7.52,96,13,Blocked
+2025-02-04 05:20:00,Residential,T-Junction,Under Construction,277,88,0,87,70,7.76,53,20,Blocked
+2025-02-04 05:30:00,School Zone,T-Junction,Under Construction,150,98,0,118,50,4.29,93,4,Blocked
+2025-02-04 05:40:00,Commercial,T-Junction,Dry,351,64,0,68,77,5.12,105,4,Blocked
+2025-02-04 05:50:00,School Zone,4-Way,Under Construction,167,76,0,162,29,3.09,87,0,Moderate
+2025-02-04 06:00:00,Industrial,T-Junction,Dry,87,25,0,104,69,3.55,110,17,Blocked
+2025-02-04 06:10:00,Commercial,Roundabout,Dry,97,26,1,130,38,5.64,99,7,Moderate
+2025-02-04 06:20:00,School Zone,T-Junction,Under Construction,53,95,0,125,57,8.06,52,6,Blocked
+2025-02-04 06:30:00,Industrial,Roundabout,Dry,496,66,0,61,58,3.3,96,19,Blocked
+2025-02-04 06:40:00,School Zone,T-Junction,Wet,161,27,0,150,74,2.73,97,18,Blocked
+2025-02-04 06:50:00,Industrial,T-Junction,Dry,331,19,0,70,77,6.25,98,15,Blocked
+2025-02-04 07:00:00,Residential,T-Junction,Dry,63,98,0,169,26,7.77,64,10,Moderate
+2025-02-04 07:10:00,Commercial,T-Junction,Dry,209,115,0,79,28,3.93,71,11,Moderate
+2025-02-04 07:20:00,School Zone,Roundabout,Under Construction,129,56,1,83,58,5.27,76,5,Blocked
+2025-02-04 07:30:00,School Zone,T-Junction,Dry,445,19,1,108,53,6.12,60,16,Blocked
+2025-02-04 07:40:00,Commercial,4-Way,Dry,440,58,1,177,27,3.12,110,1,Moderate
+2025-02-04 07:50:00,School Zone,Roundabout,Under Construction,123,74,0,65,55,8.14,68,2,Blocked
+2025-02-04 08:00:00,Industrial,4-Way,Wet,184,55,0,131,75,7.15,105,14,Blocked
+2025-02-04 08:10:00,Commercial,Roundabout,Wet,58,82,1,141,36,3.18,83,15,Moderate
+2025-02-04 08:20:00,Residential,Roundabout,Dry,449,36,0,150,14,8.13,110,11,Smooth
+2025-02-04 08:30:00,Commercial,T-Junction,Wet,427,80,1,148,50,4.19,50,13,Blocked
+2025-02-04 08:40:00,Residential,4-Way,Under Construction,79,70,1,160,52,2.79,58,1,Blocked
+2025-02-04 08:50:00,Commercial,Roundabout,Wet,492,98,1,166,12,7.88,69,20,Smooth
+2025-02-04 09:00:00,Commercial,Roundabout,Under Construction,58,13,0,123,51,3.52,110,18,Blocked
+2025-02-04 09:10:00,School Zone,T-Junction,Dry,318,43,1,76,23,5.73,79,9,Moderate
+2025-02-04 09:20:00,Commercial,Roundabout,Wet,495,56,0,116,37,4.86,88,12,Moderate
+2025-02-04 09:30:00,Residential,T-Junction,Under Construction,272,65,1,148,57,7.71,65,18,Blocked
+2025-02-04 09:40:00,Residential,T-Junction,Under Construction,160,9,1,159,51,2.56,63,4,Blocked
+2025-02-04 09:50:00,Industrial,4-Way,Under Construction,420,101,0,173,26,5.51,56,16,Moderate
+2025-02-04 10:00:00,Residential,Roundabout,Wet,405,70,0,116,17,8.04,87,1,Smooth
+2025-02-04 10:10:00,School Zone,Roundabout,Dry,204,19,0,130,16,4.34,92,2,Smooth
+2025-02-04 10:20:00,School Zone,T-Junction,Dry,467,15,1,167,71,4.03,64,2,Blocked
+2025-02-04 10:30:00,Industrial,T-Junction,Dry,455,67,1,166,16,7.33,87,1,Smooth
+2025-02-04 10:40:00,Residential,4-Way,Dry,309,114,1,78,58,8.43,63,16,Blocked
+2025-02-04 10:50:00,Industrial,Roundabout,Dry,103,11,1,164,10,5.52,69,16,Smooth
+2025-02-04 11:00:00,Commercial,Roundabout,Under Construction,352,14,1,102,41,2.65,54,6,Moderate
+2025-02-04 11:10:00,Commercial,Roundabout,Dry,126,18,0,153,34,4.98,52,8,Moderate
+2025-02-04 11:20:00,Industrial,T-Junction,Dry,77,97,0,176,67,8.49,59,8,Blocked
+2025-02-04 11:30:00,Residential,T-Junction,Dry,44,94,0,121,9,4.81,56,12,Smooth
+2025-02-04 11:40:00,School Zone,T-Junction,Dry,163,119,0,76,68,5.28,98,11,Blocked
+2025-02-04 11:50:00,Commercial,T-Junction,Wet,367,40,0,133,38,7.49,73,0,Moderate
+2025-02-04 12:00:00,Industrial,4-Way,Wet,43,30,1,98,73,4.07,50,4,Blocked
+2025-02-04 12:10:00,Industrial,Roundabout,Wet,381,73,1,162,78,5.2,96,16,Blocked
+2025-02-04 12:20:00,School Zone,4-Way,Dry,247,101,1,157,9,5.86,81,9,Smooth
+2025-02-04 12:30:00,School Zone,T-Junction,Dry,468,6,1,134,6,3.25,109,20,Smooth
+2025-02-04 12:40:00,School Zone,T-Junction,Dry,359,104,0,143,75,3.71,71,12,Blocked
+2025-02-04 12:50:00,Industrial,4-Way,Under Construction,437,29,1,82,56,8.31,65,18,Blocked
+2025-02-04 13:00:00,School Zone,4-Way,Dry,457,53,0,68,33,3.34,86,2,Moderate
+2025-02-04 13:10:00,Commercial,4-Way,Under Construction,80,117,1,104,15,8.35,104,11,Smooth
+2025-02-04 13:20:00,Commercial,T-Junction,Dry,55,12,0,154,58,3.43,66,14,Blocked
+2025-02-04 13:30:00,School Zone,4-Way,Under Construction,232,103,0,171,17,5.93,82,5,Smooth
+2025-02-04 13:40:00,Industrial,4-Way,Wet,212,37,1,114,74,4.53,61,11,Blocked
+2025-02-04 13:50:00,Commercial,T-Junction,Under Construction,149,109,0,132,44,7.51,75,17,Moderate
+2025-02-04 14:00:00,School Zone,T-Junction,Dry,216,23,0,138,8,7.85,98,2,Smooth
+2025-02-04 14:10:00,Commercial,4-Way,Dry,191,62,1,67,6,6.44,91,5,Smooth
+2025-02-04 14:20:00,School Zone,4-Way,Under Construction,420,95,1,139,36,3.41,110,9,Moderate
+2025-02-04 14:30:00,School Zone,T-Junction,Wet,129,83,1,108,68,5.52,61,9,Blocked
+2025-02-04 14:40:00,Commercial,T-Junction,Dry,325,99,0,145,9,7.48,65,3,Smooth
+2025-02-04 14:50:00,Industrial,4-Way,Dry,332,71,0,78,39,6.51,100,1,Moderate
+2025-02-04 15:00:00,Industrial,Roundabout,Under Construction,467,42,0,178,6,7.82,75,8,Smooth
+2025-02-04 15:10:00,Industrial,Roundabout,Under Construction,157,24,0,177,24,4.93,85,17,Moderate
+2025-02-04 15:20:00,School Zone,Roundabout,Dry,112,38,1,169,7,5.91,103,11,Smooth
+2025-02-04 15:30:00,School Zone,Roundabout,Under Construction,343,25,1,88,13,8.11,106,1,Smooth
+2025-02-04 15:40:00,School Zone,T-Junction,Dry,133,85,0,179,63,4.51,68,20,Blocked
+2025-02-04 15:50:00,School Zone,Roundabout,Dry,125,93,1,171,64,3.38,92,4,Blocked
+2025-02-04 16:00:00,Commercial,T-Junction,Dry,300,5,0,72,12,2.64,57,10,Smooth
+2025-02-04 16:10:00,Industrial,T-Junction,Dry,328,9,1,139,51,3.04,96,17,Blocked
+2025-02-04 16:20:00,Commercial,T-Junction,Dry,389,91,0,114,61,2.83,53,1,Blocked
+2025-02-04 16:30:00,Residential,T-Junction,Under Construction,387,102,0,115,69,4.53,58,5,Blocked
+2025-02-04 16:40:00,Commercial,T-Junction,Under Construction,202,23,0,176,60,7.68,89,5,Blocked
+2025-02-04 16:50:00,Industrial,4-Way,Wet,108,68,1,99,43,8.01,59,20,Moderate
+2025-02-04 17:00:00,Residential,Roundabout,Wet,406,99,1,170,71,6.27,84,0,Blocked
+2025-02-04 17:10:00,School Zone,4-Way,Dry,384,67,0,103,40,4.12,77,0,Moderate
+2025-02-04 17:20:00,School Zone,4-Way,Dry,110,14,1,132,59,3.61,89,6,Blocked
+2025-02-04 17:30:00,Commercial,4-Way,Wet,160,68,0,145,25,7.33,91,12,Moderate
+2025-02-04 17:40:00,Commercial,T-Junction,Under Construction,290,25,1,108,30,3.43,70,2,Moderate
+2025-02-04 17:50:00,Residential,T-Junction,Under Construction,112,23,0,68,73,5.68,61,18,Blocked
+2025-02-04 18:00:00,School Zone,T-Junction,Dry,182,104,1,138,73,8.25,87,6,Blocked
+2025-02-04 18:10:00,Commercial,4-Way,Dry,413,102,1,67,78,3.47,63,19,Blocked
+2025-02-04 18:20:00,School Zone,4-Way,Dry,335,98,1,163,35,3.81,68,2,Moderate
+2025-02-04 18:30:00,Commercial,4-Way,Wet,371,67,0,96,50,7.62,108,11,Blocked
+2025-02-04 18:40:00,Residential,Roundabout,Under Construction,86,26,1,149,20,4.64,106,12,Moderate
+2025-02-04 18:50:00,School Zone,4-Way,Wet,410,99,0,162,57,7.11,51,18,Blocked
+2025-02-04 19:00:00,Commercial,T-Junction,Dry,336,70,0,131,5,8.31,92,18,Smooth
+2025-02-04 19:10:00,Commercial,4-Way,Under Construction,442,72,0,90,24,7.12,89,12,Moderate
+2025-02-04 19:20:00,Commercial,4-Way,Wet,342,118,0,90,39,6.02,58,15,Moderate
+2025-02-04 19:30:00,Residential,T-Junction,Under Construction,127,93,1,173,76,6.96,81,12,Blocked
+2025-02-04 19:40:00,Industrial,Roundabout,Wet,83,111,1,168,64,5.27,71,18,Blocked
+2025-02-04 19:50:00,Industrial,Roundabout,Dry,40,69,0,155,15,3.32,56,7,Smooth
+2025-02-04 20:00:00,Residential,4-Way,Wet,336,112,1,95,47,3.32,89,7,Moderate
+2025-02-04 20:10:00,School Zone,4-Way,Under Construction,141,37,1,96,11,3.9,88,8,Smooth
+2025-02-04 20:20:00,School Zone,Roundabout,Dry,190,92,0,108,35,8.15,64,9,Moderate
+2025-02-04 20:30:00,Commercial,4-Way,Under Construction,172,107,1,73,77,2.71,57,7,Blocked
+2025-02-04 20:40:00,Residential,T-Junction,Under Construction,302,110,0,109,63,6.4,51,5,Blocked
+2025-02-04 20:50:00,School Zone,Roundabout,Wet,398,32,1,163,55,2.74,62,20,Blocked
+2025-02-04 21:00:00,Residential,4-Way,Under Construction,462,8,0,73,68,7.04,50,20,Blocked
+2025-02-04 21:10:00,Residential,T-Junction,Dry,245,29,0,141,56,4.78,60,10,Blocked
+2025-02-04 21:20:00,School Zone,T-Junction,Under Construction,421,49,1,167,69,4.03,84,3,Blocked
+2025-02-04 21:30:00,Residential,T-Junction,Wet,266,119,0,110,78,4.56,53,2,Blocked
+2025-02-04 21:40:00,School Zone,4-Way,Dry,293,87,1,122,49,7.63,63,12,Moderate
+2025-02-04 21:50:00,Commercial,4-Way,Dry,116,17,0,92,38,6.19,62,2,Moderate
+2025-02-04 22:00:00,Commercial,Roundabout,Dry,142,113,1,80,54,5.49,80,18,Blocked
+2025-02-04 22:10:00,Residential,Roundabout,Dry,126,80,1,97,76,4.42,85,14,Blocked
+2025-02-04 22:20:00,Commercial,4-Way,Wet,390,22,1,133,58,3.31,98,4,Blocked
+2025-02-04 22:30:00,Residential,T-Junction,Dry,272,20,1,146,16,7.95,86,8,Smooth
+2025-02-04 22:40:00,School Zone,T-Junction,Dry,263,65,0,166,71,5.37,69,3,Blocked
+2025-02-04 22:50:00,Residential,T-Junction,Dry,293,107,0,111,46,6.04,65,17,Moderate
+2025-02-04 23:00:00,Commercial,T-Junction,Dry,145,101,0,126,31,4.86,103,3,Moderate
+2025-02-04 23:10:00,School Zone,Roundabout,Wet,476,88,0,82,69,5.06,80,6,Blocked
+2025-02-04 23:20:00,School Zone,Roundabout,Dry,421,64,0,143,11,7.59,93,1,Smooth
+2025-02-04 23:30:00,Commercial,4-Way,Wet,118,48,0,75,27,8.1,102,20,Moderate
+2025-02-04 23:40:00,School Zone,T-Junction,Under Construction,213,21,0,104,34,5.48,55,3,Moderate
+2025-02-04 23:50:00,Commercial,Roundabout,Under Construction,374,98,0,89,18,5.75,78,1,Smooth
+2025-02-05 00:00:00,Commercial,4-Way,Dry,293,72,1,177,65,3.69,109,10,Blocked
+2025-02-05 00:10:00,Residential,4-Way,Wet,361,43,1,179,74,4.01,109,4,Blocked
+2025-02-05 00:20:00,Residential,T-Junction,Under Construction,285,113,1,91,11,6.04,61,5,Smooth
+2025-02-05 00:30:00,School Zone,Roundabout,Dry,128,93,1,146,5,7.84,63,7,Smooth
+2025-02-05 00:40:00,Commercial,T-Junction,Dry,287,10,1,78,50,5.15,101,17,Blocked
+2025-02-05 00:50:00,Industrial,T-Junction,Dry,364,107,0,60,69,7.38,79,13,Blocked
+2025-02-05 01:00:00,Commercial,T-Junction,Dry,492,75,0,97,66,5.85,79,18,Blocked
+2025-02-05 01:10:00,School Zone,4-Way,Under Construction,178,55,0,79,70,2.9,76,15,Blocked
+2025-02-05 01:20:00,Industrial,T-Junction,Dry,319,99,1,136,70,6.39,107,19,Blocked
+2025-02-05 01:30:00,Residential,4-Way,Dry,296,68,0,162,21,7.22,79,2,Moderate
+2025-02-05 01:40:00,Residential,Roundabout,Wet,346,19,1,121,19,8.2,101,20,Smooth
+2025-02-05 01:50:00,Commercial,4-Way,Under Construction,41,8,1,152,58,3.97,98,11,Blocked
+2025-02-05 02:00:00,Residential,T-Junction,Wet,115,51,1,100,16,8.19,93,18,Smooth
+2025-02-05 02:10:00,Industrial,4-Way,Wet,247,59,1,80,51,3.03,94,12,Blocked
+2025-02-05 02:20:00,Commercial,T-Junction,Dry,142,42,0,142,68,5.15,63,0,Blocked
+2025-02-05 02:30:00,School Zone,T-Junction,Dry,130,76,0,62,26,6.41,78,6,Moderate
+2025-02-05 02:40:00,Commercial,Roundabout,Dry,449,98,0,180,43,2.98,82,16,Moderate
+2025-02-05 02:50:00,Residential,T-Junction,Under Construction,183,89,0,155,58,3.49,107,8,Blocked
+2025-02-05 03:00:00,School Zone,Roundabout,Under Construction,50,44,1,72,21,6.62,97,9,Moderate
+2025-02-05 03:10:00,Residential,Roundabout,Dry,471,77,0,94,41,4.74,99,16,Moderate
+2025-02-05 03:20:00,Industrial,4-Way,Under Construction,354,10,0,79,27,6.26,84,10,Moderate
+2025-02-05 03:30:00,Residential,T-Junction,Wet,56,18,1,150,68,6.44,53,2,Blocked
+2025-02-05 03:40:00,Residential,T-Junction,Dry,475,113,1,94,10,7.4,57,3,Smooth
+2025-02-05 03:50:00,Commercial,4-Way,Wet,427,68,1,61,47,4.58,72,6,Moderate
+2025-02-05 04:00:00,Industrial,T-Junction,Under Construction,469,58,0,121,62,6.19,105,20,Blocked
+2025-02-05 04:10:00,Commercial,Roundabout,Dry,119,64,0,132,12,5.52,106,18,Smooth
+2025-02-05 04:20:00,Industrial,T-Junction,Under Construction,274,69,1,160,52,3.21,98,3,Blocked
+2025-02-05 04:30:00,Commercial,Roundabout,Under Construction,291,49,1,116,54,6.79,65,6,Blocked
+2025-02-05 04:40:00,School Zone,Roundabout,Under Construction,337,77,0,101,30,6.04,95,10,Moderate
+2025-02-05 04:50:00,Industrial,4-Way,Wet,80,110,1,113,27,8.38,67,4,Moderate
+2025-02-05 05:00:00,School Zone,Roundabout,Under Construction,144,46,1,163,69,3.98,57,4,Blocked
+2025-02-05 05:10:00,School Zone,4-Way,Dry,80,73,0,158,45,7.03,72,2,Moderate
+2025-02-05 05:20:00,Commercial,4-Way,Dry,158,5,1,136,13,2.77,85,8,Smooth
+2025-02-05 05:30:00,Commercial,Roundabout,Dry,339,21,1,150,30,8.42,66,15,Moderate
+2025-02-05 05:40:00,Industrial,4-Way,Wet,286,52,1,76,68,3.62,106,13,Blocked
+2025-02-05 05:50:00,School Zone,4-Way,Under Construction,167,26,0,171,75,5.34,85,17,Blocked
+2025-02-05 06:00:00,Commercial,4-Way,Dry,46,120,0,145,62,4.11,90,5,Blocked
+2025-02-05 06:10:00,Commercial,T-Junction,Under Construction,119,16,1,129,7,6.54,56,10,Smooth
+2025-02-05 06:20:00,Industrial,4-Way,Wet,491,61,0,81,20,2.68,88,17,Moderate
+2025-02-05 06:30:00,Industrial,T-Junction,Under Construction,145,87,1,122,30,8.16,100,8,Moderate
+2025-02-05 06:40:00,Residential,T-Junction,Under Construction,225,8,1,119,37,4.26,103,17,Moderate
+2025-02-05 06:50:00,Residential,4-Way,Under Construction,94,78,0,64,42,6.42,81,18,Moderate
+2025-02-05 07:00:00,Commercial,T-Junction,Dry,66,65,0,111,71,7.04,72,10,Blocked
+2025-02-05 07:10:00,School Zone,4-Way,Dry,188,113,1,164,61,3.81,53,4,Blocked
+2025-02-05 07:20:00,Commercial,4-Way,Dry,102,25,0,153,23,6.97,92,2,Moderate
+2025-02-05 07:30:00,Residential,T-Junction,Wet,324,21,1,144,11,4.11,68,9,Smooth
+2025-02-05 07:40:00,Industrial,Roundabout,Wet,66,32,0,114,56,3.6,101,18,Blocked
+2025-02-05 07:50:00,Residential,4-Way,Under Construction,330,60,1,91,25,6.23,55,19,Moderate
+2025-02-05 08:00:00,Residential,4-Way,Dry,410,81,0,66,39,2.52,101,2,Moderate
+2025-02-05 08:10:00,School Zone,T-Junction,Dry,263,120,1,108,35,8.36,53,10,Moderate
+2025-02-05 08:20:00,Residential,T-Junction,Wet,50,119,1,172,72,6.23,81,8,Blocked
+2025-02-05 08:30:00,Commercial,Roundabout,Under Construction,199,101,1,165,57,2.89,87,6,Blocked
+2025-02-05 08:40:00,Industrial,4-Way,Wet,475,71,1,69,43,3.33,82,6,Moderate
+2025-02-05 08:50:00,Residential,4-Way,Wet,58,97,1,126,18,8.44,69,20,Smooth
+2025-02-05 09:00:00,Residential,4-Way,Dry,107,116,1,124,66,7.45,97,9,Blocked
+2025-02-05 09:10:00,Commercial,Roundabout,Wet,355,102,1,140,64,5.97,107,2,Blocked
+2025-02-05 09:20:00,School Zone,Roundabout,Under Construction,496,90,1,104,51,7.79,80,4,Blocked
+2025-02-05 09:30:00,Residential,4-Way,Dry,491,117,0,118,38,8.18,57,1,Moderate
+2025-02-05 09:40:00,Industrial,4-Way,Wet,188,84,1,88,48,3.37,73,2,Moderate
+2025-02-05 09:50:00,Commercial,T-Junction,Wet,485,34,0,125,34,6.09,78,20,Moderate
+2025-02-05 10:00:00,Residential,T-Junction,Dry,187,109,0,156,33,6.4,58,12,Moderate
+2025-02-05 10:10:00,Residential,Roundabout,Wet,309,20,0,141,33,5.8,89,14,Moderate
+2025-02-05 10:20:00,School Zone,T-Junction,Dry,73,99,0,121,19,4.26,68,2,Smooth
+2025-02-05 10:30:00,Industrial,T-Junction,Dry,170,104,1,174,80,3.1,63,1,Blocked
+2025-02-05 10:40:00,School Zone,Roundabout,Under Construction,399,33,1,148,80,3.01,110,19,Blocked
+2025-02-05 10:50:00,Commercial,T-Junction,Dry,274,5,0,124,50,8.44,67,20,Blocked
+2025-02-05 11:00:00,Residential,4-Way,Dry,173,44,1,121,50,3.39,75,13,Blocked
+2025-02-05 11:10:00,Commercial,Roundabout,Under Construction,151,14,1,169,7,7.76,100,14,Smooth
+2025-02-05 11:20:00,School Zone,T-Junction,Dry,497,46,0,127,24,3.24,76,15,Moderate
+2025-02-05 11:30:00,School Zone,T-Junction,Dry,193,47,1,63,14,6.66,91,8,Smooth
+2025-02-05 11:40:00,Commercial,T-Junction,Wet,235,39,0,95,42,4.33,50,4,Moderate
+2025-02-05 11:50:00,Residential,T-Junction,Wet,237,92,0,154,39,6.37,64,3,Moderate
+2025-02-05 12:00:00,Commercial,4-Way,Under Construction,106,43,0,150,38,4.92,69,12,Moderate
+2025-02-05 12:10:00,School Zone,T-Junction,Under Construction,320,18,0,162,64,6.49,58,2,Blocked
+2025-02-05 12:20:00,Commercial,T-Junction,Wet,293,112,1,165,5,4.24,70,0,Smooth
+2025-02-05 12:30:00,Industrial,T-Junction,Dry,306,93,0,102,28,3.57,70,17,Moderate
+2025-02-05 12:40:00,Commercial,4-Way,Dry,297,120,1,166,79,7.34,82,2,Blocked
+2025-02-05 12:50:00,Commercial,Roundabout,Dry,158,52,1,137,39,7.58,108,20,Moderate
+2025-02-05 13:00:00,School Zone,T-Junction,Wet,195,84,0,64,38,4.25,52,6,Moderate
+2025-02-05 13:10:00,Commercial,Roundabout,Dry,78,111,0,154,32,4.52,105,5,Moderate
+2025-02-05 13:20:00,Industrial,Roundabout,Dry,101,73,1,171,56,3.02,59,4,Blocked
+2025-02-05 13:30:00,Commercial,4-Way,Wet,259,43,0,131,43,4.64,79,9,Moderate
+2025-02-05 13:40:00,Industrial,Roundabout,Dry,403,107,1,112,62,8.13,98,3,Blocked
+2025-02-05 13:50:00,Residential,4-Way,Under Construction,255,63,1,126,72,3.99,68,11,Blocked
+2025-02-05 14:00:00,School Zone,4-Way,Dry,372,38,1,146,34,4.52,79,2,Moderate
+2025-02-05 14:10:00,Commercial,4-Way,Wet,371,88,1,144,24,5.55,87,7,Moderate
+2025-02-05 14:20:00,Industrial,T-Junction,Wet,481,98,0,168,54,7.72,99,18,Blocked
+2025-02-05 14:30:00,Commercial,4-Way,Wet,295,82,0,145,13,3.03,103,0,Smooth
+2025-02-05 14:40:00,School Zone,T-Junction,Under Construction,200,42,1,111,21,3.49,101,20,Moderate
+2025-02-05 14:50:00,Industrial,4-Way,Under Construction,380,49,1,153,73,2.83,100,20,Blocked
+2025-02-05 15:00:00,Commercial,T-Junction,Wet,145,98,1,157,13,5.34,68,9,Smooth
+2025-02-05 15:10:00,School Zone,4-Way,Under Construction,142,16,1,137,10,6.81,78,9,Smooth
+2025-02-05 15:20:00,Industrial,Roundabout,Wet,255,37,0,154,78,5.4,59,18,Blocked
+2025-02-05 15:30:00,Residential,Roundabout,Dry,325,50,1,136,80,2.69,82,12,Blocked
+2025-02-05 15:40:00,Residential,T-Junction,Dry,389,16,0,101,64,3.12,93,7,Blocked
+2025-02-05 15:50:00,Residential,4-Way,Dry,94,36,1,97,59,2.55,53,1,Blocked
+2025-02-05 16:00:00,Commercial,Roundabout,Wet,80,18,0,82,72,6.32,57,12,Blocked
+2025-02-05 16:10:00,Residential,Roundabout,Under Construction,481,13,1,137,79,5.81,71,9,Blocked
+2025-02-05 16:20:00,Commercial,T-Junction,Dry,215,115,1,175,42,3.04,97,0,Moderate
+2025-02-05 16:30:00,Industrial,4-Way,Wet,114,65,1,158,70,2.98,90,15,Blocked
+2025-02-05 16:40:00,Industrial,Roundabout,Wet,422,50,1,69,42,4.74,99,13,Moderate
+2025-02-05 16:50:00,Industrial,T-Junction,Under Construction,156,27,1,124,59,2.71,104,15,Blocked
+2025-02-05 17:00:00,Industrial,4-Way,Wet,81,7,0,170,10,3.88,71,3,Smooth
+2025-02-05 17:10:00,Commercial,4-Way,Wet,173,88,1,169,51,3.26,86,3,Blocked
